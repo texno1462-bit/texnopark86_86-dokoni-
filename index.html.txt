@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Saytim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Salom, dunyo!</h1>
+        <p>Bu mening birinchi saytlarimdan biri.</p>
+    </header>
+
+    <main>
+        <h2>Biz haqimizda</h2>
+        <p>Bu sayt HTML va CSS bilan yaratildi.</p>
+    </main>
+
+    <footer>
+        <p>© 2026 Mening Saytim</p>
+    </footer>
+</body>
+</html>
